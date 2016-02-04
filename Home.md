@@ -4,23 +4,30 @@
 
 **CSS**
 Es una hoja de estilo  se utiliza  para ver y crear la presentación de un documento que se encuentra en una web.Le da color puedes cambiar las fuentes de las letras le da ancho largo alto bajo. 
+
 ** JS:**
   Se utiliza en aplicaciones externas en nuestra pagina web,
 Js es una  programación   orientado a objetos que fueron diseñados par leer datos internos.Como un calendario podemos verlo pero el interior tiene un gran vocabulario que permite arrancar todo aquello que lo tenemos oculto y lo arranca con variables y demas.
+
 **DIFERNCIA ENTRE SERVIDOR Y UN CLIENTE:**
 SERVIDOR:
 Un servidor es una aplicación donde subimos nuestra web para poder mosatrarsela a nuetro cliente. Cuendo lo ha visualizado nos da una contestacion si le gusta o hay que hacer algun cambio.
 EL CLIENTE:
 Es el que hace su peticion de como quiere que quede su web.
+
 **CMS**
 Es un gestor de descargas de paginas web
+
 **SUBLIME TEXT**
 Es una pantalla donde editamos los textos que luego se verán en nuestra web , introducimos html, css ,y javascript y podemos visualizar todo nuestro trabajo con Bitnami y otros mas.
 OTROS son el terminal de githup.deskstop
+
 **TERMINAL USO TIPOS**
 Es un aparato electrónico  que utilizamos para trabajar con un ordenador o consola. 
+
 **tipos de terminales
 Los sistemas originales UNIX® no tenían consolas.
+
 **Terminales tontas**
 Terminales tontas son piezas de hardware especializadas que le permiten conectar a computadoras a través de líneas serie.
 **Terminales X**
