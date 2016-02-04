@@ -1,6 +1,6 @@
 **HTML:
 
--Es una estructura donde describimos de alguna forma el lenguaje de las etiquetas que ponemos para poder diferenciar las cosa como por ejemplo los titulos lesponemos <h1> <h2> esto le dara tamaños. Al igual que cuando queramos poner una imagen le `pondremos <img> para que nos de una imagen, describe lo básico de los  códigos y con ello veremos el contenido de una página web, texto, imágenes.etc...
+-Es una estructura donde describimos de alguna forma el lenguaje de las etiquetas que ponemos para poder diferenciar las cosa como por ejemplo los titulos lesponemos h1 h2 esto le dara tamaños. Al igual que cuando queramos poner una imagen le `pondremos <img> para que nos de una imagen, describe lo básico de los  códigos y con ello veremos el contenido de una página web, texto, imágenes.etc...
 
 **CSS
 Es una hoja de estilo  se utiliza  para ver y crear la presentación de un documento que se encuentra en una web.Le da color puedes cambiar las fuentes de las letras le da ancho largo alto bajo. 
