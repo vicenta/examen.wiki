@@ -1,4 +1,4 @@
-**HTML:
+**HTML:**
 
 -Es una estructura donde describimos de alguna forma el lenguaje de las etiquetas que ponemos para poder diferenciar las cosa como por ejemplo los titulos lesponemos h1 h2 esto le dara tamaños. Al igual que cuando queramos poner una imagen le `pondremos <img> para que nos de una imagen, describe lo básico de los  códigos y con ello veremos el contenido de una página web, texto, imágenes.etc...
 
