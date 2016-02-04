@@ -27,7 +27,7 @@ OTROS son el terminal de githup.deskstop
 **TERMINAL USO TIPOS**
 Es un aparato electrónico  que utilizamos para trabajar con un ordenador o consola. 
 
-**tipos de terminales
+**tipos de terminales**
 Los sistemas originales UNIX® no tenían consolas.
 <br>
 **TERMINALES TONTAS**
